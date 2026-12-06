@@ -1,5 +1,11 @@
 {
   "certificates": [
+        {
+      "name": "Agile Team Coach (ICP-ACC)",
+      "date": "2026-12-04",
+      "issuer": "ICA",
+      "url": "https://www.credly.com/badges/90a092c7-6371-4fd6-9220-19c93c7a13fc"
+    },
     {
       "name": "DI2X Train the Trainer",
       "date": "2026-03-16",
