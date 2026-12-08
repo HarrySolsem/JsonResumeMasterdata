@@ -21,6 +21,7 @@
 - #49: Enebakk summary rewritten in present tense; no portfolio count/budget in summaries, since they change over time (owner, PR #52 thread).
 - #8/#10: Riverty summary is now the owner's proposed ~350-char text (50 staff, 5 team leads, 15 direct reports); office-presence sentence removed. The numbers exist only in the summary/issue, not in highlights.
 - #34/#35/#36: merged volunteer entries (sameie, STOFO, all 13 NITO-url entries incl. DNB/Sharecat/GlobalConnect groups) into one each, en+no. Sameie and STOFO have no endDate (current sameie / likeperson ongoing). STOFO board end 2026-11-15 (owner, #36 comment) is stated in summary text only. Volunteer now 10 entries; merged entry sits at the slot of its start date.
+- #12: Pro-bono konsulent summary completed (en+no) with generic wording only; no new facts. Merge with other Prosperastiftelsen entries is a separate issue, not done.
 
 ## Open threads
 - nothing
