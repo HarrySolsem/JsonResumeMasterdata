@@ -21,6 +21,7 @@
 - #49: Enebakk summary rewritten in present tense; no portfolio count/budget in summaries, since they change over time (owner, PR #52 thread).
 - #8/#10: Riverty summary is now the owner's proposed ~350-char text (50 staff, 5 team leads, 15 direct reports); office-presence sentence removed. The numbers exist only in the summary/issue, not in highlights.
 - #34/#35/#36: merged volunteer entries (sameie, STOFO, all 13 NITO-url entries incl. DNB/Sharecat/GlobalConnect groups) into one each, en+no. Sameie and STOFO have no endDate (current sameie / likeperson ongoing). STOFO board end 2026-11-15 (owner, #36 comment) is stated in summary text only. Volunteer now 10 entries; merged entry sits at the slot of its start date.
+- #19: Solsem Consulting highlight now says sporadic assignments for Umoe Mandal after employment (2002–2008) until 2026 (owner, #19 comment 2026-11-23). en had two duplicate 20-year lines; merged into one.
 
 ## Open threads
 - nothing
