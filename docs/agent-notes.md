@@ -23,6 +23,7 @@
 - #34/#35/#36: merged volunteer entries (sameie, STOFO, all 13 NITO-url entries incl. DNB/Sharecat/GlobalConnect groups) into one each, en+no. Sameie and STOFO have no endDate (current sameie / likeperson ongoing). STOFO board end 2026-11-15 (owner, #36 comment) is stated in summary text only. Volunteer now 10 entries; merged entry sits at the slot of its start date.
 - #19: Solsem Consulting highlight now says sporadic assignments for Umoe Mandal after employment (2002–2008) until 2026 (owner, #19 comment 2026-11-23). en had two duplicate 20-year lines; merged into one.
 - #12: Pro-bono konsulent summary completed (en+no) with generic wording only; no new facts. Merge with other Prosperastiftelsen entries is a separate issue, not done.
+- #30: ended work/projects (endDate set) use past tense in summaries, en+no. Kept «Jeg» (dropping it is left to owner). Riverty summary left as is (noun phrase, #8/#10). Scripted edit: assert each old string occurs once per field, then json.dumps round-trip.
 
 ## Open threads
 - nothing

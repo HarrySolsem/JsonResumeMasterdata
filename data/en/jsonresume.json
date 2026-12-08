@@ -1,5 +1,5 @@
 {
-"certificates": [
+  "certificates": [
     {
       "name": "Agile Team Coach (ICP-ACC)",
       "date": "2026-12-04",
@@ -247,7 +247,7 @@
     {
       "name": "Artists' network (KN)",
       "startDate": "2025-10-05",
-      "description": "The project's mandate is to prepare a draft for a joint strategy for KN, including prioritizing which issues should be promoted. It will also develop proposals for how KN can demonstrate and communicate the value of its work to its member organizations, and create a two-year action plan outlining how KN should prioritize and succeed in implementing the strategy.",
+      "description": "The project's mandate was to prepare a draft for a joint strategy for KN, including prioritizing which issues should be promoted. It would also develop proposals for how KN could demonstrate and communicate the value of its work to its member organizations, and create a two-year action plan outlining how KN should prioritize and succeed in implementing the strategy.",
       "url": "https://www.prosperastiftelsen.no",
       "entity": "The Prospera Foundation",
       "endDate": "2026-02-28",
@@ -281,7 +281,7 @@
     {
       "name": "Safety alarms",
       "startDate": "2025-06-20",
-      "description": "The project aims to implement new safety alarms in Enebakk Municipality. This includes the procurement, configuration, and rollout of the alarms, as well as training staff in how to use the system.",
+      "description": "The project aimed to implement new safety alarms in Enebakk Municipality. This included the procurement, configuration, and rollout of the alarms, as well as training staff in how to use the system.",
       "url": "https://www.enebakk.kommune.no",
       "entity": "Enebakk Municipality",
       "endDate": "2025-12-31",
@@ -332,7 +332,7 @@
     {
       "name": "RELOVE V25",
       "startDate": "2025-02-01",
-      "description": "RELOVE needs effective methods to document and showcase its societal value. This is crucial both to ensure continued support and to communicate the organization's significance in the local community. In the long term, RELOVE aims to qualify for a permanent position in the state budget. The pro bono team will therefore assist RELOVE in articulating their core business and identity in a clear and concise manner. The team will develop a few concise statements that capture the essence of RELOVE's operations, define the concrete value creation from RELOVE's various activity areas, and establish systematic measurement routines to document the organization's impact and results going forward, for example, through structured registration of recycled textile volumes or the number of young people entering employment.",
+      "description": "RELOVE needed effective methods to document and showcase its societal value. This was crucial both to ensure continued support and to communicate the organization's significance in the local community. In the long term, RELOVE aimed to qualify for a permanent position in the state budget. The pro bono team would therefore assist RELOVE in articulating their core business and identity in a clear and concise manner. The team would develop a few concise statements that capture the essence of RELOVE's operations, define the concrete value creation from RELOVE's various activity areas, and establish systematic measurement routines to document the organization's impact and results going forward, for example, through structured registration of recycled textile volumes or the number of young people entering employment.",
       "url": "https://www.relove.info",
       "entity": "The Prospera Foundation",
       "endDate": "2025-06-01",
@@ -374,7 +374,7 @@
     {
       "name": "OOF H24 - Finance and Business Management",
       "startDate": "2024-10-01",
-      "description": "The purpose of this project is to assist OOF in selecting and implementing digital tools that will streamline and simplify administrative and operational processes. OOF aims to minimize manual tasks while strengthening its ability to maintain oversight and control within key functions such as time tracking, budget management, accounting, and project management.",
+      "description": "The purpose of this project was to assist OOF in selecting and implementing digital tools that will streamline and simplify administrative and operational processes. OOF aimed to minimize manual tasks while strengthening its ability to maintain oversight and control within key functions such as time tracking, budget management, accounting, and project management.",
       "url": "https://www.osloogomlandfriluftsrad.no/",
       "entity": "The Prospera Foundation",
       "endDate": "2025-01-01",
@@ -413,7 +413,7 @@
     {
       "name": "Decommissioning of legacy log tool and deployment of agents",
       "startDate": "2020-07-01",
-      "description": "The project's mandate is to decommission old hardware, set up new hardware, and deploy various security-related agents on thousands of servers. My tasks in this project included continuous follow-up, stakeholder management, planning, reporting to portfolio management, reporting to the steering group, and handling project documentation. I coordinated resources, both internal and from our partners. Due to the country's situation, these tasks were largely carried out via Microsoft Teams.",
+      "description": "The project's mandate was to decommission old hardware, set up new hardware, and deploy various security-related agents on thousands of servers. My tasks in this project included continuous follow-up, stakeholder management, planning, reporting to portfolio management, reporting to the steering group, and handling project documentation. I coordinated resources, both internal and from our partners. Due to the country's situation, these tasks were largely carried out via Microsoft Teams.",
       "url": "https://dnb.no",
       "endDate": "2020-11-01",
       "entity": "DNB",
@@ -430,7 +430,7 @@
     {
       "name": "Implementing extended security focus in DNB software lifecycle",
       "startDate": "2020-07-01",
-      "description": "The project's mandate is to identify needs, procure, implement, and establish governance documents for solutions that increase focus on security aspects throughout the software lifecycle for software developed internally and by our partners. My tasks in this project included continuous follow-up, stakeholder management, planning, reporting to portfolio management, reporting to the steering group, and handling project documentation. I coordinated resources, both internal and from our partners. Supplier dialogue included describing requirements, conducting supplier evaluations. Due to the country's situation, these tasks were largely carried out via Microsoft Teams.",
+      "description": "The project's mandate was to identify needs, procure, implement, and establish governance documents for solutions that increase focus on security aspects throughout the software lifecycle for software developed internally and by our partners. My tasks in this project included continuous follow-up, stakeholder management, planning, reporting to portfolio management, reporting to the steering group, and handling project documentation. I coordinated resources, both internal and from our partners. Supplier dialogue included describing requirements, conducting supplier evaluations. Due to the country's situation, these tasks were largely carried out via Microsoft Teams.",
       "url": "https://dnb.no",
       "endDate": "2020-11-01",
       "entity": "DNB",
@@ -447,7 +447,7 @@
     {
       "name": "IAM - Cleanup and Compliance",
       "startDate": "2020-06-01",
-      "description": "The project's mandate is to implement extended automation of access management using ServiceNow, IIQ, and other relevant tools. My tasks in this project included continuous follow-up, stakeholder management, planning, reporting to portfolio management, reporting to the steering group, and handling project documentation. Due to the country's situation, these tasks were largely carried out via Microsoft Teams.",
+      "description": "The project's mandate was to implement extended automation of access management using ServiceNow, IIQ, and other relevant tools. My tasks in this project included continuous follow-up, stakeholder management, planning, reporting to portfolio management, reporting to the steering group, and handling project documentation. Due to the country's situation, these tasks were largely carried out via Microsoft Teams.",
       "url": "https://dnb.no",
       "endDate": "2020-11-01",
       "entity": "DNB",
@@ -641,7 +641,7 @@
       "url": "https://www.prosperastiftelsen.no",
       "startDate": "2025-10-01",
       "endDate": "2026-02-28",
-      "summary": "As a project mentor at The Prospera Foundation, I provide guidance and support to project managers and teams to help them successfully plan, execute, and complete their projects. My role involves sharing best practices in project management, offering advice on overcoming challenges, and helping to develop effective strategies for achieving project goals. I work closely with project teams to ensure they have the necessary skills and resources to deliver high-quality results on time and within budget. By fostering a collaborative environment and encouraging continuous learning, I aim to enhance the overall effectiveness of project management within the organization",
+      "summary": "As a project mentor at The Prospera Foundation, I provided guidance and support to project managers and teams to help them successfully plan, execute, and complete their projects. My role involved sharing best practices in project management, offering advice on overcoming challenges, and helping to develop effective strategies for achieving project goals. I worked closely with project teams to ensure they have the necessary skills and resources to deliver high-quality results on time and within budget. By fostering a collaborative environment and encouraging continuous learning, I aimed to enhance the overall effectiveness of project management within the organization",
       "highlights": [
         "Mentored on planning documents, milestone management, and risk registers.",
         "Introduced impact mapping and a simple benefit plan per initiative.",
@@ -669,7 +669,7 @@
       "url": "https://www.prosperastiftelsen.no",
       "startDate": "2024-10-01",
       "endDate": "2025-10-01",
-      "summary": "Hired as a project manager at The Prospera Foundation. My responsibilities include leading project teams, planning, prioritizing, and decision-making, overall responsibility for the quality of deliverables, ensuring deadlines are met, and anchoring with the project recipient. In this role, I actively apply knowledge from my certifications in Prosci Change Management and PRINCE2 project methodology, combined with experience from Lean and Agile. I have built and led several teams of up to 5 people, focusing on creating team spirit and psychological safety. All projects have been delivered according to quality goals and within the set deadlines.",
+      "summary": "Hired as a project manager at The Prospera Foundation. My responsibilities included leading project teams, planning, prioritizing, and decision-making, overall responsibility for the quality of deliverables, ensuring deadlines are met, and anchoring with the project recipient. In this role, I actively applied knowledge from my certifications in Prosci Change Management and PRINCE2 project methodology, combined with experience from Lean and Agile. I have built and led several teams of up to 5 people, focusing on creating team spirit and psychological safety. All projects have been delivered according to quality goals and within the set deadlines.",
       "highlights": [
         "Operational leadership of cross-functional teams (1-5 FTE) with a clear milestone plan.",
         "PRINCE2 governance: business case, decision log, and deviation management.",
@@ -702,7 +702,7 @@
       "position": "Consultant",
       "url": "https://www.stofo.org",
       "startDate": "2023-05-01",
-      "summary": "Consultant supporting the newly hired Secretary General with strategy clarifications, organizational development, recruitment, onboarding of new employees, and miscellaneous administrative tasks related to the operation of the association.",
+      "summary": "Consultant who supported the newly hired Secretary General with strategy clarifications, organizational development, recruitment, onboarding of new employees, and miscellaneous administrative tasks related to the operation of the association.",
       "endDate": "2023-06-01"
     },
     {
@@ -743,7 +743,7 @@
       "position": "Project Manager",
       "url": "https://www.dnb.no",
       "startDate": "2020-05-01",
-      "summary": "My contributions here led to projects being delivered faster and with better end results for users, in addition to increased value for the funds invested in the projects. As a project manager in DNB's IT Security department, I was responsible for 5 projects and their daily management, reported to steering committees, and followed up on deliveries and finances. These include an IAM compliance project, implementation of DDoS protection for a selection of DNB's system portfolio, increased security focus within DNB's software lifecycle, and the decommissioning of an old shared logging solution. Tools used include Microsoft Project, ServiceNow, and Microsoft Office.",
+      "summary": "My contributions here led to projects being delivered faster and with better end results for users, in addition to increased value for the funds invested in the projects. As a project manager in DNB's IT Security department, I was responsible for 5 projects and their daily management, reported to steering committees, and followed up on deliveries and finances. These included an IAM compliance project, implementation of DDoS protection for a selection of DNB's system portfolio, increased security focus within DNB's software lifecycle, and the decommissioning of an old shared logging solution. Tools used included Microsoft Project, ServiceNow, and Microsoft Office.",
       "endDate": "2021-01-01",
       "highlights": [
         "Led IAM compliance, DDoS rollout, and secure SDLC initiatives.",
